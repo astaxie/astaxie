@@ -1,21 +1,44 @@
-👋 Hi there! I'm the creator behind innovative tech projects spanning the Gopher and AI worlds.
+# Asta / astaxie
 
-## AI Pioneer & Creator
-- [TokenHub](https://github.com/astaxie/tokenhub) - TokenHub is a private enterprise AI gateway.
-- [DeepChat](https://github.com/thinkinaixyz/deepchat) - Founder and lead developer 
-- [Go-MCP](https://github.com/ThinkInAIXYZ/go-mcp) - Creator and maintainer
+```text
+ ###  #####   #   #  ###  ##### ##### #   # #####
+#   #   #     ##  # #   #   #     #   #   # #
+#####   #     # # # #####   #     #   #   # ####
+#   #   #     #  ## #   #   #     #    # #  #
+#   # #####   #   # #   #   #   #####   #   #####
+```
 
-## Open Source Legacy
-- [beego](https://github.com/beego/beego) - Owner & Originator of the longest-standing Web framework in the Go ecosystem
-- [beedb](https://github.com/astaxie/beedb) - Created the first ORM library for Go
-- [Swagger UI Generator for Go](https://github.com/yvasiyarov/swagger) - Pioneered the first tool to generate API docs with Swagger for Go
-- [build-web-application-with-golang](https://github.com/astaxie/build-web-application-with-golang) - Authored the first open source Go book
+**AI Native Systems Architect · Open-source Builder**
 
-## From Gopher to AI Pro
-My journey began in the Go community where I created foundational tools that shaped the ecosystem. Today, I'm focused on advancing AI technologies through my latest projects at ThinkInAI.
+I design and build the infrastructure, tools, and products that turn AI models into working systems.
 
-📫 **Contact:** Open a GitHub issue for project-related discussions or reach me at xiemengjun@gmail.com
+My work spans enterprise AI governance, agent tooling, and the workspaces where people use AI every day.
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=astaxie&label=Visitors" alt="visitor badge"/>       
-</p>
+## 🛠️ What I'm building
+
+| Project | Focus | What it enables |
+| --- | --- | --- |
+| **[TokenHub](https://github.com/astaxie/TokenHub)** | Enterprise AI governance | Govern model access, routing, permissions, usage attribution, budgets, and provider reconciliation. |
+| **[Aer](https://github.com/aerbrowser/)** | AI-native browser workspace | Bring organized workspaces, page-aware AI, and agents into everyday browsing and work. |
+| **[DeepChat](https://github.com/ThinkInAIXYZ/deepchat)** | Local-first agent desktop | Work with models, tools, Skills, and agent runtimes in one desktop application. |
+| **[Go-MCP](https://github.com/ThinkInAIXYZ/go-mcp)** | Agent tool connectivity | Connect AI applications with tools and external systems through a Go implementation of MCP. |
+
+## 🧠 Architecture principles
+
+- **Start with the work.** Design around real tasks, context, tools, and the people using the system.
+- **Make control part of the architecture.** Treat permissions, observability, reliability, and cost as design concerns from the beginning.
+- **Build for change.** Use clear interfaces so models, tools, and workflows can evolve independently.
+
+## 🌱 Roots in Go & open source
+
+I bring the same focus on reusable infrastructure and developer experience from my work in Go to the AI systems I build today.
+
+- **[Beego](https://github.com/beego/beego)** — Creator of the Go web framework for web applications, APIs, and backend services.
+- **[Build Web Application with Golang](https://github.com/astaxie/build-web-application-with-golang)** — Author of the open-source book on building web applications with Go.
+- Earlier work includes **[beedb](https://github.com/astaxie/beedb)** and contributions to **[Swagger tooling for Go](https://github.com/yvasiyarov/swagger)**.
+
+## 📫 Let's connect
+
+Interested in AI infrastructure, agent systems, and practical AI-native product design.
+
+For project questions, start with the relevant repository's issues or discussions. For collaboration: **[xiemengjun@gmail.com](mailto:xiemengjun@gmail.com)**.
