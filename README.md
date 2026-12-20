@@ -1,14 +1,6 @@
-# Asta / astaxie
+![Asta / astaxie — DeepChat, TokenHub and Go-MCP light up a neural network](./assets/astaxie-neural.gif)
 
-```text
- ###  #####   #   #  ###  ##### ##### #   # #####
-#   #   #     ##  # #   #   #     #   #   # #
-#####   #     # # # #####   #     #   #   # ####
-#   #   #     #  ## #   #   #     #    # #  #
-#   # #####   #   # #   #   #   #####   #   #####
-```
-
-**AI systems architect · Founder of [ThinkInAI](https://github.com/ThinkInAIXYZ)**
+**Asta · AI systems architect · Founder of [ThinkInAI](https://github.com/ThinkInAIXYZ)**
 
 I created [DeepChat](https://github.com/ThinkInAIXYZ/deepchat) so you can run an AI agent on your desktop and inspect its tool calls. I built [TokenHub](https://github.com/astaxie/TokenHub) so teams can trace each model request back to a project and see what it cost.
 
